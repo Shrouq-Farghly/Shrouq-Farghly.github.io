@@ -1,53 +1,50 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shrouq Mohamed | Portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for Shrouq Mohamed with an animated block-letter intro, a large name behind a portrait, skills, projects, experience and contact sections. Purple and off-white with a contour-line background.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div id="intro" aria-label="Skip intro"><div id="px"></div></div>
-<nav><a href="#top"><b>SM</b>&ensp;Shrouq Mohamed</a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#exp">Experience</a><button id="theme" aria-label="Toggle theme">☼</button><a class="btn" href="#contact">Start a project</a></div></nav>
-
-<header class="hero" id="top">
-<h1>Shrouq Mohamed</h1>
-<div class="role">IT Student</div>
-<div class="photo" id="photo"><img src="photo.webp" alt="Shrouq Mohamed"><img class="x" src="photo.webp" alt=""></div>
-<p class="intro">IT student working on IoT, embedded systems and AI.</p>
-<a class="btn cta" href="#work">See my work</a>
-</header>
-
-<section class="dark" id="about">
-<p id="say">Hi, I’m Shrouq, an IT student. I enjoy programming, web development and building smart systems with IoT, embedded technology and AI.</p>
-</section>
-
-<section class="dark" id="skills">
-<h2>What I work with</h2>
-<div class="row" style="align-items:start"><div><h3>Programming</h3><p class="tags"><span>Python</span><span>C Programming</span><span>JavaScript</span></p></div><div><h3>Web Development</h3><p class="tags"><span>HTML5</span><span>CSS3</span><span>Front-End Development</span></p></div><div><h3>Technology &amp; IT</h3><p class="tags"><span>Linux</span><span>Information Technology</span><span>Computer Networking</span><span>Internet of Things (IoT)</span><span>Raspberry Pi</span><span>Embedded Systems</span></p></div><div><h3>AI &amp; Software</h3><p class="tags"><span>Artificial Intelligence (AI)</span><span>AI Fundamentals</span><span>Software Development</span><span>Problem Solving</span></p></div><div><h3>Personal Skills</h3><p class="tags"><span>Analytical Thinking</span><span>Teamwork</span><span>Communication</span><span>Time Management</span><span>Research Skills</span></p></div><div class="code">const shrouq = {
-  focus: "IoT &amp; AI",
-  loves: ["code", "smart devices"]
-};</div></div>
-</section>
-
-<section id="work">
-<h2>Smart Glove &amp; Agricultural Drone</h2>
-<div class="work"><h3>Smart Dual-Mode Sign Language Translator Glove</h3><span class="tags"><span>IoT</span><span>Embedded Systems</span><span>Assistive Technology</span></span><p>Developing a glove to translate sign language into text and speech.</p><b>Currently under development.</b></div>
-<div class="work" style="background:#10362f;top:110px"><h3>Agricultural Drone for Date Palm Pollination</h3><span class="tags"><span>Agricultural Technology</span><span>Robotics</span><span>Embedded Systems</span></span><p>Contributed to a date palm pollination drone prototype.</p><b>Reached the prototype stage.</b></div>
-</section>
-
-<section class="exp" id="exp">
-<h2>Experience</h2>
-<article><h3>Organizing Committee (OC) Member</h3><ul style="padding-left:20px;margin-top:12px"><li>Participated in organizing university seminars, events, and technical sessions.</li><li>Assisted in event planning, preparation, and on-site coordination.</li><li>Collaborated with the organizing team to ensure smooth event execution.</li><li>Contributed to coordinating student activities and university events.</li></ul></article>
-</section>
-
-<section class="dark" id="contact">
-<div class="row"><div><h2>Start a project</h2><p>Let’s connect and talk about your idea.</p></div>
-<div style="line-height:2.6">LinkedIn: <a href="https://www.linkedin.com/in/shrouq-mohamed-farghly-mohamed" target="_blank" rel="noopener" style="text-decoration:underline;overflow-wrap:anywhere">shrouq-mohamed-farghly-mohamed</a><br>GitHub: <a href="https://github.com/Shrouq-Farghly" target="_blank" rel="noopener" style="text-decoration:underline;overflow-wrap:anywhere">Shrouq-Farghly</a><br>Email: <a href="mailto:shrouqfarghly7@gmail.com" target="_blank" rel="noopener" style="text-decoration:underline;overflow-wrap:anywhere">shrouqfarghly7@gmail.com</a></div></div>
-</section>
-
-<script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Shrouq Mohamed</title>
+    <meta
+      name="description"
+      content="Portfolio of Shrouq Mohamed, an IT student working on IoT and AI."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <nav>
+        <a href="index.html"><b>Shrouq Mohamed</b></a
+        ><button id="menu" aria-expanded="false" aria-label="Menu">☰</button>
+        <div id="links">
+          <a href="index.html" class="on" aria-current="page">Home</a><a href="about.html">About</a
+          ><a href="projects.html">Projects</a><a href="project.html">Smart Glove</a
+          ><a href="contact.html">Contact</a>
+        </div>
+        <button id="theme" aria-label="Toggle theme">☼</button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Shrouq Mohamed</h1>
+        <div class="role">IT Student</div>
+        <div class="photo" id="photo">
+          <img src="images/photo.webp" alt="Shrouq Mohamed" /><img
+            class="x"
+            src="images/photo.webp"
+            alt=""
+          />
+        </div>
+        <a class="btn cta" href="projects.html">See my work</a>
+      </section>
+    </main>
+    <footer>
+      © 2026 Shrouq Mohamed · <a href="https://github.com/Shrouq-Farghly">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/shrouq-mohamed-farghly-mohamed">LinkedIn</a>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>
